@@ -1,0 +1,10 @@
+/* src/assets/css/services.css */
+.services-wrapper,
+.services-list,
+.service-item,
+.service-body,
+.service-content,
+.service-image {
+  all: unset !important;
+}
+/* Reapply styles from OurServicesPage.vue */

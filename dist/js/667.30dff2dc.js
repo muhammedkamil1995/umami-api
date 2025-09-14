@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkumami"]=self["webpackChunkumami"]||[]).push([[667],{9667:function(a,n,s){s.r(n),s.d(n,{default:function(){return l}});var t=s(6768);const e={class:"wishlist animate"};function u(a,n,s,u,i,r){return(0,t.uX)(),(0,t.CE)("div",e,n[0]||(n[0]=[(0,t.Lk)("h2",null,"My Wishlist",-1),(0,t.Lk)("p",null,"You haven’t saved any products yet.",-1)]))}var i={name:"WishlistPage"},r=s(1241);const c=(0,r.A)(i,[["render",u],["__scopeId","data-v-836ad578"]]);var l=c}}]);
+//# sourceMappingURL=667.30dff2dc.js.map
